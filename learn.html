@@ -29,7 +29,7 @@ description: Hands-on AI and data science workshops for middle and high school s
             {% for month in site.data.syllabus.months %}
             <tr>
               <th scope="row"><span class="visually-hidden">Step </span>{{ forloop.index }}</th>
-              <td class="learn-topic"><strong>{{ month.title }}</strong><span>{{ month.tools }}</span></td>
+              <td class="learn-topic"><strong>{{ month.title }}</strong><span>{{ month.tools }}</span>{% if month.slides %}<span><a href="{{ month.slides | relative_url }}" aria-label="Slides for {{ month.title }}">Slides</a></span>{% endif %}</td>
               <td class="learn-practice">{{ month.output }}</td>
             </tr>
             {% endfor %}
