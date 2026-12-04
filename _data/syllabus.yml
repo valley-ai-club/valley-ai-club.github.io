@@ -8,6 +8,7 @@ months:
   - title: Python, R & datasets
     output: Load a dataset and explore its columns.
     tools: Colab · pandas
+    slides: /slides/workshop-3.html
   - title: Data wrangling
     output: Fix missing values, labels, and duplicates.
     tools: pandas

@@ -58,6 +58,7 @@
 .learn-schedule td:last-child{padding-right:0}
 .learn-topic strong{display:block;font-size:15px;line-height:1.5;font-weight:600;color:#20374b}
 .learn-topic span{display:block;font-size:12px;line-height:1.6;color:#60717b;margin-top:3px}
+.learn-topic a{text-decoration:underline;text-underline-offset:3px}
 .learn-practice{color:#4d5c68}
 .learn-datasets{font-size:13px;line-height:1.7;color:#60717b;margin-top:16px}
 .learn-sidebar{border-left:1px solid #dce3e5;padding-left:24px}
