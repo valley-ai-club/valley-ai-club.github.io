@@ -13,7 +13,7 @@ join_label: Register
 
 Kick off our AI and data science workshop series, taught by leading
 researchers in statistics and AI. In this first session, you'll set up GitHub, create a repository,
-and make your first commit. Each session has one hour of teaching followed by
+and make your first commit. This session has one hour of teaching followed by
 one hour of hands-on office hours.
 
 The workshops are open to students in grades 7–12. Room and parking details
